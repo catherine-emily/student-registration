@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to our home page</h1>
+    <p >This is the home page of our website.</p>
+    <button id="click-btn" onclick="printClick()">click me</button>
+    <div id="container"></div>
+    <script>
+        // console.log(document.getElementById('click-btn'))
+        let count = 0;
+        function printClick() {
+            // alert('Button clicked the button');
+            let pTag = document.createElement('p') // <p></p>
+            pTag.innerText = 'You clicked the button'; // <p>You clicked the button</p>
+
+            let container = document.getElementById('container');
+            container.appendChild(pTag);
+        }
+    </script>
+</body>
+</html>

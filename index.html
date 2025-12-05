@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>
+            Student Registration Platform
+        </title>
+
+    </head>
+    <body>
+        <h1>
+            Welcome to the Student Registration Platform
+        </h1>
+        <!-- <pre title="this means hello,">
+            hello
+            this is <b><del>catherine</del></b>. 
+            i like football
+
+
+            bye.
+        </pre> -->
+        <input type="email" placeholder="Email" id="email"/>
+        <br />
+        <br />
+        <input type="text" placeholder="Name" id="name"/>
+        <br />
+        <br />
+        <input type="number" placeholder="Phone Number" id="phoneNumber"/>
+        <br />
+        <br />
+        <button onclick="box()">
+            Register
+        </button>
+
+        <!-- <br />
+        <br />
+
+        <a href="./home.html" target="_blank">Home Page</a>
+
+        <br />
+        <br />
+
+        <img src="./images.webp" alt="Image of Cat" width="200" height="200" /> -->
+    </body>
+    <script>
+    
+        function box() {
+
+           let email = document.getElementById("email").value
+           let name = document.getElementById("name").value
+           let phoneNumber = document.getElementById("phoneNumber").value
+           alert("Your Name: " +  name + "\nYour Email: " + email + "\nYour Phone Number: " + phoneNumber)
+        }
+    </script>
+
+</html>
